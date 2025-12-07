@@ -16,6 +16,11 @@ This is a **portfolio-grade, end-to-end analytics project** built using:
 - Python (Pandas, exploratory analysis, visualization)
 - Tableau (executive-level dashboard)
 
+📊 Live Tableau Dashboard  
+🔗 View the interactive executive dashboard here:  
+[Mobile Mechanic Operations Dashboard – Tableau Public](https://public.tableau.com/app/profile/jason.summers2480/viz/MobileMechanicOperationsAnalysis/MobileMechanicOperationsDashboard?publish=yes)
+
+
 ---
 
 ## 📁 Repository Structure
@@ -110,6 +115,8 @@ Tools used:
 ---
 
 ## 📊 Tableau Executive Dashboard
+🔗 Live Dashboard: [View on Tableau Public](https://public.tableau.com/app/profile/jason.summers2480/viz/MobileMechanicOperationsAnalysis/MobileMechanicOperationsDashboard?publish=yes)
+
 
 The Tableau dashboard provides an executive-level operational snapshot including:
 
