@@ -1,0 +1,19 @@
+service_type,min_hours,max_hours,min_parts_cost,max_parts_cost,category
+Oil Change,0.4,0.8,25,60,Maintenance
+Tire Rotation,0.4,0.7,0,20,Maintenance
+Brake Pads & Rotors,2.0,4.0,150,450,Brakes
+Battery Replacement,0.5,1.0,90,250,Electrical
+Fluid Service,1.0,2.0,60,200,Maintenance
+Basic Diagnostic,0.8,1.5,0,0,Diagnostics
+Check Engine Light Diagnostic,1.0,2.0,0,0,Diagnostics
+Electrical Diagnostic,1.2,2.5,0,40,Diagnostics
+Alternator Replacement,1.5,3.0,150,450,Electrical
+Starter Replacement,1.5,3.0,120,350,Electrical
+Wheel Bearing,2.0,4.0,120,300,Suspension
+Suspension Components,3.0,5.5,200,600,Suspension
+Window Regulator,1.2,3.0,80,250,Electrical
+Door Lock Actuator,1.0,2.5,60,220,Electrical
+Power Window Switch,0.7,2.0,40,150,Electrical
+Door Handle,0.8,2.2,40,180,Body/Electrical
+AC Recharge,1.0,2.0,60,200,AC
+AC Compressor Replacement,3.0,5.0,250,700,AC

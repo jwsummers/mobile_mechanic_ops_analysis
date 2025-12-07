@@ -1,0 +1,131 @@
+customer_id,first_name,last_name,city,vehicle_make,vehicle_model,vehicle_year,customer_type
+1,Emily,Smith,Phoenix,Mercedes,E-Class,2012,High Repeat
+2,Brittany,Williams,Tempe,Honda,Pilot,2006,High Repeat
+3,Jessica,Taylor,Tempe,Chevrolet,Silverado,2022,High Repeat
+4,Brittany,Wilson,Chandler,Mercedes,E-Class,2013,One-time
+5,Laura,Wilson,Gilbert,Toyota,RAV4,2009,High Repeat
+6,Emily,Williams,Mesa,Jeep,Wrangler,2016,One-time
+7,Daniel,Johnson,Phoenix,BMW,5 Series,2022,High Repeat
+8,Michael,Moore,Gilbert,Subaru,Impreza,2016,Medium Repeat
+9,Sarah,Davis,Gilbert,Honda,Civic,2012,One-time
+10,Daniel,Anderson,Phoenix,Subaru,Forester,2010,High Repeat
+11,Daniel,Williams,Tempe,Chevrolet,Equinox,2022,Medium Repeat
+12,Brian,Gonzalez,Gilbert,Ford,Escape,2015,One-time
+13,Jessica,Johnson,Gilbert,Toyota,Tacoma,2013,High Repeat
+14,Robert,Miller,Phoenix,BMW,5 Series,2017,One-time
+15,Brian,Jones,Gilbert,Mercedes,C-Class,2012,Medium Repeat
+16,Daniel,Jackson,Mesa,Kia,Optima,2017,High Repeat
+17,Anthony,Thomas,Maricopa,Ford,F-150,2008,High Repeat
+18,Ashley,Martin,Maricopa,Ford,Explorer,2017,Medium Repeat
+19,Anthony,Rodriguez,Tempe,Hyundai,Elantra,2008,Medium Repeat
+20,Daniel,Hernandez,Maricopa,Kia,Sorento,2018,High Repeat
+21,Daniel,Taylor,Chandler,Toyota,Camry,2014,One-time
+22,Nicole,Miller,Chandler,Kia,Sorento,2010,Medium Repeat
+23,John,Martin,Gilbert,Kia,Sorento,2005,High Repeat
+24,Amanda,Davis,Maricopa,Jeep,Wrangler,2007,High Repeat
+25,Michael,Moore,Chandler,Hyundai,Elantra,2020,One-time
+26,Daniel,Taylor,Tempe,Ford,Explorer,2011,One-time
+27,Amanda,Gonzalez,Phoenix,Chevrolet,Malibu,2019,One-time
+28,Emily,Davis,Chandler,Hyundai,Elantra,2015,High Repeat
+29,Jessica,Jackson,Chandler,Kia,Sportage,2007,Medium Repeat
+30,Jessica,Williams,Maricopa,Toyota,RAV4,2007,Medium Repeat
+31,Rachel,Miller,Tempe,Nissan,Altima,2020,High Repeat
+32,Ashley,Miller,Maricopa,Hyundai,Elantra,2018,High Repeat
+33,Brian,Johnson,Phoenix,Subaru,Impreza,2008,High Repeat
+34,Emily,Davis,Chandler,Jeep,Wrangler,2022,Medium Repeat
+35,Laura,Rodriguez,Mesa,Subaru,Outback,2007,Medium Repeat
+36,Emily,Johnson,Phoenix,Kia,Optima,2005,One-time
+37,Laura,Wilson,Mesa,Chevrolet,Tahoe,2011,One-time
+38,Laura,Gonzalez,Maricopa,Toyota,Tacoma,2013,One-time
+39,Amanda,Wilson,Phoenix,Hyundai,Tucson,2022,Medium Repeat
+40,David,Miller,Gilbert,Hyundai,Elantra,2006,Medium Repeat
+41,Sarah,Hernandez,Maricopa,Kia,Sportage,2020,Medium Repeat
+42,Laura,Johnson,Tempe,Kia,Sportage,2010,High Repeat
+43,Jessica,Gonzalez,Maricopa,Honda,Accord,2006,Medium Repeat
+44,Kevin,Jackson,Tempe,Subaru,Forester,2013,High Repeat
+45,Jessica,Rodriguez,Mesa,Jeep,Wrangler,2014,Medium Repeat
+46,John,Anderson,Tempe,Honda,Civic,2007,Medium Repeat
+47,Daniel,Jones,Gilbert,Kia,Sportage,2012,High Repeat
+48,Brian,Moore,Phoenix,Ford,Fusion,2021,High Repeat
+49,Amanda,Brown,Chandler,Kia,Sorento,2008,One-time
+50,David,Rodriguez,Gilbert,Kia,Optima,2011,Medium Repeat
+51,Daniel,Taylor,Mesa,Chevrolet,Malibu,2006,High Repeat
+52,Daniel,Johnson,Maricopa,Subaru,Forester,2009,Medium Repeat
+53,Laura,Anderson,Tempe,Nissan,Sentra,2018,Medium Repeat
+54,Michael,Jones,Tempe,Honda,Civic,2016,Medium Repeat
+55,Ashley,Jones,Maricopa,Ford,Fusion,2016,One-time
+56,Megan,Miller,Phoenix,Toyota,Corolla,2008,High Repeat
+57,Ashley,Martin,Phoenix,Kia,Sportage,2012,One-time
+58,Ashley,Smith,Chandler,Ford,Fusion,2018,One-time
+59,Daniel,Garcia,Phoenix,Chevrolet,Silverado,2017,One-time
+60,Jessica,Miller,Mesa,Hyundai,Sonata,2014,One-time
+61,Jessica,Smith,Phoenix,Chevrolet,Equinox,2017,High Repeat
+62,Daniel,Lopez,Phoenix,Honda,Pilot,2022,High Repeat
+63,Emily,Rodriguez,Chandler,Toyota,RAV4,2006,High Repeat
+64,Megan,Hernandez,Mesa,Subaru,Impreza,2021,High Repeat
+65,Chris,Rodriguez,Maricopa,BMW,X3,2018,High Repeat
+66,Chris,Lopez,Mesa,Kia,Sportage,2015,Medium Repeat
+67,Emily,Martinez,Tempe,Mercedes,E-Class,2018,High Repeat
+68,Brittany,Jones,Chandler,Nissan,Rogue,2017,Medium Repeat
+69,Nicole,Jackson,Gilbert,Ford,Explorer,2022,One-time
+70,Amanda,Miller,Mesa,Nissan,Sentra,2015,Medium Repeat
+71,Chris,Taylor,Mesa,Hyundai,Tucson,2010,Medium Repeat
+72,Anthony,Martin,Gilbert,Nissan,Altima,2012,Medium Repeat
+73,Chris,Jones,Maricopa,Chevrolet,Silverado,2012,One-time
+74,Michael,Anderson,Mesa,BMW,X3,2011,Medium Repeat
+75,Rachel,Gonzalez,Chandler,Subaru,Outback,2005,One-time
+76,Ashley,Davis,Chandler,Honda,Pilot,2006,Medium Repeat
+77,Brian,Jones,Mesa,Honda,CR-V,2019,Medium Repeat
+78,Ashley,Moore,Mesa,Kia,Sportage,2020,Medium Repeat
+79,Daniel,Taylor,Mesa,Chevrolet,Equinox,2013,Medium Repeat
+80,Jessica,Rodriguez,Gilbert,Nissan,Rogue,2022,High Repeat
+81,Jessica,Gonzalez,Phoenix,Ford,Escape,2011,High Repeat
+82,Robert,Moore,Mesa,Subaru,Forester,2006,High Repeat
+83,James,Jackson,Phoenix,Subaru,Outback,2017,Medium Repeat
+84,Amanda,Gonzalez,Mesa,Jeep,Cherokee,2022,Medium Repeat
+85,Rachel,Davis,Gilbert,Chevrolet,Tahoe,2020,High Repeat
+86,James,Garcia,Mesa,Jeep,Wrangler,2022,High Repeat
+87,Kevin,Jackson,Phoenix,Subaru,Outback,2007,Medium Repeat
+88,Brian,Garcia,Maricopa,Ford,Fusion,2017,High Repeat
+89,Robert,Hernandez,Mesa,Hyundai,Sonata,2018,High Repeat
+90,Rachel,Smith,Phoenix,Honda,Civic,2016,High Repeat
+91,Sarah,Smith,Chandler,Honda,Accord,2005,Medium Repeat
+92,David,Thomas,Phoenix,Chevrolet,Silverado,2011,Medium Repeat
+93,Megan,Garcia,Tempe,Nissan,Sentra,2008,Medium Repeat
+94,Amanda,Brown,Tempe,Ford,F-150,2014,Medium Repeat
+95,James,Miller,Maricopa,Subaru,Impreza,2012,High Repeat
+96,Nicole,Brown,Tempe,Nissan,Altima,2016,Medium Repeat
+97,Megan,Williams,Tempe,Mercedes,GLC,2015,High Repeat
+98,Rachel,Brown,Mesa,Subaru,Forester,2019,Medium Repeat
+99,Laura,Taylor,Phoenix,Subaru,Forester,2022,Medium Repeat
+100,Ashley,Jackson,Gilbert,Hyundai,Sonata,2012,One-time
+101,Daniel,Anderson,Chandler,Honda,Pilot,2017,High Repeat
+102,Robert,Garcia,Mesa,Hyundai,Elantra,2016,Medium Repeat
+103,Daniel,Martin,Phoenix,Jeep,Grand Cherokee,2022,High Repeat
+104,Michael,Davis,Phoenix,Chevrolet,Tahoe,2020,Medium Repeat
+105,Rachel,Thomas,Mesa,Chevrolet,Silverado,2007,High Repeat
+106,Jessica,Martinez,Phoenix,Subaru,Impreza,2016,Medium Repeat
+107,Megan,Wilson,Phoenix,Kia,Optima,2015,High Repeat
+108,Daniel,Martinez,Gilbert,Hyundai,Elantra,2008,Medium Repeat
+109,Emily,Moore,Phoenix,Jeep,Wrangler,2011,High Repeat
+110,Daniel,Jackson,Tempe,Hyundai,Tucson,2014,One-time
+111,Amanda,Davis,Gilbert,Chevrolet,Equinox,2014,High Repeat
+112,David,Rodriguez,Maricopa,Kia,Sportage,2022,High Repeat
+113,Rachel,Brown,Maricopa,Ford,Fusion,2020,Medium Repeat
+114,Laura,Johnson,Gilbert,Jeep,Grand Cherokee,2008,One-time
+115,Rachel,Williams,Tempe,Subaru,Impreza,2006,High Repeat
+116,Amanda,Williams,Chandler,BMW,3 Series,2022,Medium Repeat
+117,Nicole,Martin,Chandler,BMW,X3,2017,Medium Repeat
+118,Amanda,Jackson,Mesa,Hyundai,Sonata,2006,Medium Repeat
+119,Chris,Miller,Gilbert,Honda,Civic,2010,High Repeat
+120,Michael,Garcia,Maricopa,Kia,Sorento,2019,Medium Repeat
+121,Amanda,Johnson,Chandler,Hyundai,Sonata,2014,Medium Repeat
+122,Michael,Davis,Gilbert,Hyundai,Tucson,2011,Medium Repeat
+123,Jessica,Jones,Gilbert,Kia,Sportage,2007,High Repeat
+124,Nicole,Jackson,Gilbert,Nissan,Rogue,2008,Medium Repeat
+125,James,Rodriguez,Tempe,Nissan,Sentra,2020,Medium Repeat
+126,Sarah,Wilson,Phoenix,BMW,5 Series,2013,High Repeat
+127,Kevin,Jackson,Maricopa,Chevrolet,Malibu,2006,Medium Repeat
+128,Rachel,Taylor,Phoenix,Ford,Explorer,2013,High Repeat
+129,Ashley,Thomas,Maricopa,BMW,5 Series,2016,Medium Repeat
+130,Emily,Garcia,Gilbert,Jeep,Grand Cherokee,2020,High Repeat
