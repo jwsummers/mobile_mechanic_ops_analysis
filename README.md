@@ -1,4 +1,4 @@
-🚗 Mobile Mechanic Operations Performance Analysis  
+Mobile Mechanic Operations Performance Analysis  
 A Data Analytics Project by Jason Summers
 
 This project analyzes profitability, customer retention, service mix, and mobile travel cost impact for a single-technician mobile mechanic business operating in Maricopa County, AZ.
@@ -16,14 +16,14 @@ This is a **portfolio-grade, end-to-end analytics project** built using:
 - Python (Pandas, exploratory analysis, visualization)
 - Tableau (executive-level dashboard)
 
-📊 Live Tableau Dashboard  
+Live Tableau Dashboard  
 🔗 View the interactive executive dashboard here:  
 [Mobile Mechanic Operations Dashboard – Tableau Public](https://public.tableau.com/app/profile/jason.summers2480/viz/MobileMechanicOperationsAnalysis/MobileMechanicOperationsDashboard?publish=yes)
 
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 mobile-mechanic-ops-analysis/
@@ -49,7 +49,7 @@ mobile-mechanic-ops-analysis/
 
 ---
 
-## 🎯 Project Overview
+## Project Overview
 
 This project analyzes a **12-month operational dataset (320 repair orders)** for a mobile mechanic business with the goals of:
 
@@ -61,7 +61,7 @@ This project analyzes a **12-month operational dataset (320 repair orders)** for
 
 ---
 
-## 🧹 Data Cleaning & Preparation
+## Data Cleaning & Preparation
 
 ### Excel
 - Converted raw CSV files into structured tables
@@ -93,7 +93,7 @@ This project analyzes a **12-month operational dataset (320 repair orders)** for
 
 ---
 
-## 🐍 Python Analysis
+## Python Analysis
 
 Python was used to:
 - Validate SQL and Excel calculations
@@ -114,7 +114,7 @@ Tools used:
 
 ---
 
-## 📊 Tableau Executive Dashboard
+## Tableau Executive Dashboard
 🔗 Live Dashboard: [View on Tableau Public](https://public.tableau.com/app/profile/jason.summers2480/viz/MobileMechanicOperationsAnalysis/MobileMechanicOperationsDashboard?publish=yes)
 
 
@@ -140,7 +140,7 @@ The dashboard enables operational strategy decisions in a single view.
 
 ---
 
-## 🚀 Key Insights
+## Key Insights
 
 - **Total Annual Profit:** ~$76,500  
 - **Total Repair Orders:** 320  
@@ -153,7 +153,7 @@ The dashboard enables operational strategy decisions in a single view.
 
 ---
 
-## 🧠 Skills Demonstrated
+## Skills Demonstrated
 
 ### Technical Analytics Skills
 - Data cleaning & validation
@@ -172,7 +172,7 @@ The dashboard enables operational strategy decisions in a single view.
 
 ---
 
-## 📌 About This Project
+## About This Project
 
 This project reflects my background in:
 - Automotive diagnostics & repair operations
@@ -188,7 +188,7 @@ It was built specifically to support my transition into:
 
 ---
 
-## 👋 About Me
+## About Me
 
 I’m Jason Summers — a diagnostics expert, operations leader, and aspiring data analyst.
 
@@ -196,7 +196,7 @@ After 20+ years solving complex automotive and operational problems, I now apply
 
 ---
 
-## 📬 Contact
+## Contact
 
 - **LinkedIn:** https://www.linkedin.com/in/jason-w-summers/
 - **GitHub:** https://github.com/jwsummers  
