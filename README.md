@@ -1,4 +1,4 @@
-Mobile Mechanic Operations Performance Analysis  
+# Mobile Mechanic Operations Performance Analysis  
 A Data Analytics Project by Jason Summers
 
 This project analyzes profitability, customer retention, service mix, and mobile travel cost impact for a single-technician mobile mechanic business operating in Maricopa County, AZ.
